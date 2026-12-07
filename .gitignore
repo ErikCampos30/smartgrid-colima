@@ -1,0 +1,12 @@
+﻿.venv/
+.env
+*.env
+__pycache__/
+*.py[cod]
+spark_cluster/data/
+spark_cluster/models/
+*.parquet
+node_modules/
+.expo/
+.DS_Store
+Thumbs.db
